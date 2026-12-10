@@ -10,6 +10,8 @@ redirect_from:
 
 I'm a CS PhD candidate at [WashU](https://washu.edu/) in the [Multimodal Vision Research Laboratory (MVRL)](https://mvrl.cse.wustl.edu/), advised by [Prof. Nathan Jacobs](https://jacobsn.github.io/). I have over five years of industry experience focusing on perception algorithms for autonomous driving and robotics. My research interests include computer vision, deep learning, and robotics. My current research focuses on Image/Video Generation, 3D Vision (3DV), and Vision-Language-Action (VLA).
 
+<p style="color:#d00000; font-weight:bold;">I am looking for a 2027 research internship — available any time of the year. Please get in touch!</p>
+
 ## News
 
 <ul class="news-list" id="news-list">
