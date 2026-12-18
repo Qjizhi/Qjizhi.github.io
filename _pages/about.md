@@ -43,8 +43,8 @@ I'm a CS PhD candidate at [WashU](https://washu.edu/) in the [Multimodal Vision 
 
 <div class="filter-container">
     <div class="filter-buttons">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="selected">🌟 Selected</button>
+        <button class="filter-btn" data-filter="all">All</button>
+        <button class="filter-btn active" data-filter="selected">🌟 Selected</button>
         <button class="filter-btn" data-filter="generation">Generation</button>
         <button class="filter-btn" data-filter="3d">3D Vision</button>
         <button class="filter-btn" data-filter="perception">Perception</button>
@@ -74,10 +74,10 @@ ICLR, 2027
 </td>
 </tr>
 
-<tr class="publication-item" data-keywords="generation 3d">
+<tr class="publication-item" data-keywords="generation 3d selected">
 <td markdown="span"><img src="{{ site.baseurl }}/images/stereogenbench_resized_512x1024.png" alt="StereoGenBench"></td>
 <td markdown="span">
-**StereoGenBench: A Synthetic Multi-Camera Benchmark for Stereo Generation under Controlled Baseline Regimes**<br>
+**StereoGenBench: A Synthetic Multi-Camera Benchmark for Stereo Generation under Controlled Baseline Regimes** 🌟<br>
 Yangzhi Cui<sup>*</sup>, **Feng Qiao**<sup>*</sup>, [Nathan Jacobs](https://jacobsn.github.io/)<br>
 arXiv, 2026
 <br><a class="paper-link" href="https://arxiv.org/abs/2605.23237">arXiv</a>
@@ -98,10 +98,10 @@ arXiv, 2026
 </td>
 </tr>
 
-<tr class="publication-item" data-keywords="generation">
+<tr class="publication-item" data-keywords="generation selected">
 <td markdown="span"><img src="{{ site.baseurl }}/images/2026_arxiv_genopticalflow_resized_512x1024.png" alt="GenOpticalFlow"></td>
 <td markdown="span">
-**GenOpticalFlow: A Generative Approach to Unsupervised Optical Flow Learning**<br>
+**GenOpticalFlow: A Generative Approach to Unsupervised Optical Flow Learning** 🌟<br>
 [Yixuan Luo](https://www.computerscience.uchicago.edu/people/yixuan-luo/)<sup>*</sup>, **Feng Qiao**<sup>*</sup>, [Zhexiao Xiong](https://steven-xiong.github.io/), [Yanjing Li](https://people.cs.uchicago.edu/~yanjingl/index.html), [Nathan Jacobs](https://jacobsn.github.io/)<br>
 WACV, 2027
 <br><a class="paper-link" href="https://arxiv.org/abs/2603.22270">arXiv</a>

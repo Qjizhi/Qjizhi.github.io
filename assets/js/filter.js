@@ -83,16 +83,14 @@
             })(containers[c]);
         }
         
-        // Ensure all items start visible
-        var pubItems = document.querySelectorAll('.publication-item');
-        for (var i = 0; i < pubItems.length; i++) {
-            pubItems[i].style.display = 'table-row';
-            pubItems[i].classList.remove('hidden');
-        }
-        var projItems = document.querySelectorAll('.project-item');
-        for (var j = 0; j < projItems.length; j++) {
-            projItems[j].style.display = 'block';
-            projItems[j].classList.remove('hidden');
+        // Apply each group's default filter (the button marked .active in the HTML)
+        for (var d = 0; d < containers.length; d++) {
+            var defScope = findScopeForContainer(containers[d]);
+            var defBtn = containers[d].querySelector('.filter-btn.active');
+            var defKeyword = defBtn ? defBtn.getAttribute('data-filter') : 'all';
+            if (defScope) {
+                applyFilterToItems(defKeyword, defScope);
+            }
         }
     }
     
