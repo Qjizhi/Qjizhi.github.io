@@ -15,6 +15,7 @@ I'm a CS PhD candidate at [WashU](https://washu.edu/) in the [Multimodal Vision 
 ## News
 
 <ul class="news-list" id="news-list">
+    <li>Dec 2026, our works <a href="https://qjizhi.github.io/track2view/">Track2View</a> and UniGenStereo were accepted by ICLR 2027.</li>
     <li>Oct 2026, our work <a href="https://arxiv.org/abs/2603.22270">GenOpticalFlow</a> was accepted by WACV 2027.</li>
     <li>Mar 2026, our work <a href="https://github.com/Qjizhi/MCPDepth">MCPDepth</a> was accepted by <a href="https://sites.google.com/view/omnicv2026/home">CVPR 2026 Omnidirectional Computer Vision 6th Workshop</a>.</li>
     <li>Jun 2025, our work <a href="https://qjizhi.github.io/genstereo">GenStereo</a> was accepted by ICCV 2025.</li>
@@ -65,7 +66,7 @@ I'm a CS PhD candidate at [WashU](https://washu.edu/) in the [Multimodal Vision 
 <td markdown="span">
 **Track2View: 4D-Consistent Camera-Controlled Video Generation via Paired 3D Point Tracks** 🌟<br>
 **Feng Qiao**, [Zhaochong An](https://zhaochongan.github.io/), [Zhexiao Xiong](https://steven-xiong.github.io/), [Serge Belongie](https://belongielab.org/), [Nathan Jacobs](https://jacobsn.github.io/)<br>
-arXiv, 2026
+ICLR, 2027
 <br><a class="paper-link" href="https://arxiv.org/abs/2606.15534">arXiv</a>
 <a class="paper-link" href="https://github.com/mvrl/Track2View">Code</a>
 <a class="paper-link" href="https://qjizhi.github.io/track2view/">Project</a>
