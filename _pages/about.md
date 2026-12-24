@@ -70,7 +70,8 @@ ICLR, 2027
 <br><a class="paper-link" href="https://arxiv.org/abs/2606.15534">arXiv</a>
 <a class="paper-link" href="https://github.com/mvrl/Track2View">Code</a>
 <a class="paper-link" href="https://qjizhi.github.io/track2view/">Project</a>
-<br><span class="paper-tag">#Generation</span><span class="paper-tag">#Video</span><span class="paper-tag">#Camera</span><span class="paper-tag">#3D</span>
+<a class="paper-link" href="https://huggingface.co/MVRL/Track2View">Model</a>
+<a class="paper-link" href="https://huggingface.co/datasets/FQiao/Track2View-MultiCamVideo-Tracks">Dataset</a>
 </td>
 </tr>
 
@@ -81,8 +82,8 @@ ICLR, 2027
 Yangzhi Cui<sup>*</sup>, **Feng Qiao**<sup>*</sup>, [Nathan Jacobs](https://jacobsn.github.io/)<br>
 arXiv, 2026
 <br><a class="paper-link" href="https://arxiv.org/abs/2605.23237">arXiv</a>
+<a class="paper-link" href="https://github.com/mvrl/StereoGenBench">Code</a>
 <a class="paper-link" href="https://huggingface.co/datasets/stereo-dataset/stereo-dataset">Dataset</a>
-<br><span class="paper-tag">#Stereo</span><span class="paper-tag">#Generation</span><span class="paper-tag">#Benchmark</span>
 </td>
 </tr>
 
@@ -94,7 +95,6 @@ arXiv, 2026
 arXiv, 2026
 <br><a class="paper-link" href="https://arxiv.org/abs/2603.13770">arXiv</a>
 <a class="paper-link" href="https://physalign.github.io/PhysAlign/">Project</a>
-<br><span class="paper-tag">#Generation</span><span class="paper-tag">#Video</span><span class="paper-tag">#3D</span>
 </td>
 </tr>
 
@@ -103,9 +103,8 @@ arXiv, 2026
 <td markdown="span">
 **GenOpticalFlow: A Generative Approach to Unsupervised Optical Flow Learning** 🌟<br>
 [Yixuan Luo](https://www.computerscience.uchicago.edu/people/yixuan-luo/)<sup>*</sup>, **Feng Qiao**<sup>*</sup>, [Zhexiao Xiong](https://steven-xiong.github.io/), [Yanjing Li](https://people.cs.uchicago.edu/~yanjingl/index.html), [Nathan Jacobs](https://jacobsn.github.io/)<br>
-WACV, 2027
+WACV, 2027 <span class="pub-oral">(Oral)</span>
 <br><a class="paper-link" href="https://arxiv.org/abs/2603.22270">arXiv</a>
-<br><span class="paper-tag">#Generation</span><span class="paper-tag">#OpticalFlow</span>
 </td>
 </tr>
 
@@ -116,7 +115,6 @@ WACV, 2027
 [Zhaochong An](https://zhaochongan.github.io/), Zirui Li, Mingqiao Ye, **Feng Qiao**, Jiaang Li, Zongwei Wu, Vishal Thengane, Chengzu Li, Lei Li, Luc Van Gool, Guolei Sun, Serge Belongie<br>
 Machine Intelligence Research (MIR), 2026
 <br><a class="paper-link" href="https://link.springer.com/article/10.1007/s11633-026-1656-7">Paper</a>
-<br><span class="paper-tag">#Survey</span><span class="paper-tag">#Video</span>
 </td>
 </tr>
 
@@ -125,10 +123,9 @@ Machine Intelligence Research (MIR), 2026
 <td markdown="span">
 **MCPDepth: Panorama Depth Estimation from Multi Cylindrical Panorama by Stereo Matching** 🌟<br>
 **Feng Qiao**, [Zhexiao Xiong](https://steven-xiong.github.io/), [Xinge Zhu](https://xingezhu.me/), [Yuexin Ma](https://yuexinma.me/), Qiumeng He, [Nathan Jacobs](https://jacobsn.github.io/)<br>
-CVPR Omnidirectional Computer Vision Workshop, 2026
+CVPR Omnidirectional Computer Vision Workshop, 2026 <span class="pub-oral">(Oral)</span>
 <br><a class="paper-link" href="https://arxiv.org/abs/2408.01653">arXiv</a>
 <a class="paper-link" href="https://github.com/Qjizhi/MCPDepth">Code</a>
-<br><span class="paper-tag">#Stereo</span><span class="paper-tag">#Depth</span><span class="paper-tag">#Panorama</span>
 </td>
 </tr>
 
@@ -143,7 +140,6 @@ ICCV, 2025
 <a class="paper-link" href="https://qjizhi.github.io/genstereo">Project</a>
 <a class="paper-link" href="https://huggingface.co/spaces/FQiao/GenStereo">Demo</a>
 <a class="paper-link" href="https://huggingface.co/FQiao/GenStereo/tree/main">Models</a>
-<br><span class="paper-tag">#Stereo</span><span class="paper-tag">#Generation</span><span class="paper-tag">#Diffusion</span>
 </td>
 </tr>
 
@@ -154,7 +150,6 @@ ICCV, 2025
 Xidong Peng, Runnan Chen, **Feng Qiao**, Lingdong Kong, Youquan Liu, Tai Wang, [Xinge Zhu](https://xingezhu.me/), [Yuexin Ma](https://yuexinma.me/)<br>
 ECCV, 2024
 <br><a class="paper-link" href="https://arxiv.org/abs/2310.08820v4">arXiv</a>
-<br><span class="paper-tag">#3DSeg</span><span class="paper-tag">#DomainAdapt</span><span class="paper-tag">#SAM</span>
 </td>
 </tr>
 
@@ -165,7 +160,6 @@ ECCV, 2024
 Zhexiao Xiong, **Feng Qiao**, Yu Zhang, Nathan Jacobs<br>
 BMVC, 2023
 <br><a class="paper-link" href="https://arxiv.org/abs/2309.01842">arXiv</a>
-<br><span class="paper-tag">#Stereo</span><span class="paper-tag">#OpticalFlow</span><span class="paper-tag">#DomainAdapt</span>
 </td>
 </tr>
 
@@ -176,7 +170,6 @@ BMVC, 2023
 Deyu An, Qiang Zhang, Jianshu Chao, Ting Li, **Feng Qiao**, Yong Deng, Zhenpeng Bian<br>
 PRCV, 2023
 <br><a class="paper-link" href="https://arxiv.org/abs/2304.05821">arXiv</a>
-<br><span class="paper-tag">#Segmentation</span><span class="paper-tag">#PowerLine</span>
 </td>
 </tr>
 
@@ -187,7 +180,6 @@ PRCV, 2023
 Pratyaksh Prabhav Rao<sup>*</sup>, **Feng Qiao**<sup>*</sup>, Weide Zhang, Yiliang Xu, Yong Deng, Guangbin Wu, Qiang Zhang<br>
 UR, 2024
 <br><a class="paper-link" href="https://ieeexplore.ieee.org/document/10597474">IEEE</a>
-<br><span class="paper-tag">#Segmentation</span><span class="paper-tag">#DomainAdapt</span><span class="paper-tag">#PowerLine</span>
 </td>
 </tr>
 
@@ -199,7 +191,6 @@ Peishan Cong, [Xinge Zhu](https://xingezhu.me/), **Feng Qiao**, Yiming Ren, Xido
 CVPR, 2022
 <br><a class="paper-link" href="https://arxiv.org/abs/2204.01026">arXiv</a>
 <a class="paper-link" href="https://github.com/4dvlab/stcrowd">Code</a>
-<br><span class="paper-tag">#Pedestrian</span><span class="paper-tag">#LiDAR</span><span class="paper-tag">#Dataset</span>
 </td>
 </tr>
 
@@ -211,7 +202,6 @@ Shuang Li, Kaixiong Gong, Chi Harold Liu, Yulin Wang, **Feng Qiao**, Xinjing Che
 CVPR, 2021
 <br><a class="paper-link" href="https://arxiv.org/abs/2103.12579">arXiv</a>
 <a class="paper-link" href="https://github.com/BIT-DA/MetaSAug">Code</a>
-<br><span class="paper-tag">#LongTail</span><span class="paper-tag">#MetaLearning</span>
 </td>
 </tr>
 
